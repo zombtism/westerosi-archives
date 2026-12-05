@@ -10,10 +10,12 @@ The Westerosi Archives is Flo’s worldbuilding reference for a *House of the Dr
 - **Healthcare** covers universal entitlements, medical finance, hospitals, professional training, patient rights, and regional care.
 - **Civilization** expands the register of houses, regional politics, trade, labor, housing, sanitation, transport, and social welfare. It also includes the working economic model for 120 AC.
 
-Use the site’s search to find entries and sections. Each section has a direct link for sharing, and the copy buttons let you pull text into writing notes.
+- **Living World** adds city and regional gazetteers, family dossiers, foodways, material culture, and the AU’s narrative and continuity registers.
+
+Browse by department or search articles and sections with department, period, region, and subject filters. The Writer’s Toolkit collects examples for prices, travel, marriage law, naming, and etiquette with links to their source entries. Each article supports reading mode and appearance settings. Bookmarks, reading history, and appearance preferences stay in the current browser.
 
 ## Running and publishing
 
-Open `index.html` in a browser to read the archive locally. The page contains its own styles, scripts, and atlas illustrations. GitHub Pages publishes from the root of `main`.
+Open `index.html` in a browser to read the archive locally. Keep `archive.css` and `archive.js` beside it. The atlas illustrations are embedded in the HTML. GitHub Pages publishes from the root of `main`.
 
 An unofficial fan project based on the world of George R. R. Martin’s *A Song of Ice and Fire* and HBO’s *House of the Dragon*.
