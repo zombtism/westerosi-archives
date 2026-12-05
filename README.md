@@ -16,6 +16,8 @@ The Westerosi Archives is Flo’s worldbuilding reference for a *House of the Dr
 
 Browse by department or search articles and sections with department, period, region, and subject filters. The Writer’s Toolkit collects examples for prices, travel, marriage law, naming, and etiquette with links to their source entries. Each article supports reading mode and appearance settings. Bookmarks, reading history, and appearance preferences stay in the current browser.
 
+[Download the Advanced Studies ZIP](downloads/Westerosi_Advanced_Studies_Entries_Registries_and_Atlas.zip) for the individual entries, registries, visual atlas, quantitative models, and manuscripts.
+
 ## Running and publishing
 
 Open `index.html` in a browser to read the archive locally. Keep `archive.css` and `archive.js` beside it. The atlas illustrations are embedded in the HTML. GitHub Pages publishes from the root of `main`.
