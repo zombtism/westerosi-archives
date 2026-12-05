@@ -14,6 +14,8 @@ The Westerosi Archives is Flo’s worldbuilding reference for a *House of the Dr
 
 - **Advanced Studies** adds magical physics, natural and social sciences, reconstructed primary sources, encyclopedic registries, and narrative development. Its quantitative studies include an interactive district scenario calculator.
 
+- **Reference Expansion** adds detailed subject references and individual record catalogues across the archive.
+
 Browse by department or search articles and sections with department, period, region, and subject filters. The Writer’s Toolkit collects examples for prices, travel, marriage law, naming, and etiquette with links to their source entries. Each article supports reading mode and appearance settings. Bookmarks, reading history, and appearance preferences stay in the current browser.
 
 [Download the Advanced Studies ZIP](downloads/Westerosi_Advanced_Studies_Entries_Registries_and_Atlas.zip) for the individual entries, registries, visual atlas, quantitative models, and manuscripts.

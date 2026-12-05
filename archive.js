@@ -36,6 +36,9 @@ const departments = {
 
 const subjectDepartments = {
   'Healthcare department': 'healthcare',
+  'Politics, law & dynasties': 'government',
+  'Individual Record Catalogues': 'foundations',
+  'Theology & Religious Life': 'anthropology',
   'Houses, Families & Hereditary Institutions': 'government',
   'Family & Dynastic Dossiers': 'government',
   'Politics & Political Institutions': 'government',
