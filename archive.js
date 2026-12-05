@@ -31,7 +31,7 @@ const departments = {
   history: ['History', 'Chronologies, archival research, and the records of the AU.'],
   anthropology: ['Anthropology', 'Languages, kinship, religion, foodways, and material culture.'],
   science: ['Natural Sciences', 'Ecology, geology, astronomy, and the limits of technology.'],
-  magic: ['Magical Physics', 'Existing notes on magic and draconic inheritance. The wider department is in development.']
+  magic: ['Magical Physics', 'Magic, draconic inheritance, and working models in thaumaturgy and arcane science.']
 };
 
 const subjectDepartments = {
@@ -51,6 +51,31 @@ const subjectDepartments = {
   'Research & Continuity': 'history',
   'Narrative Universe': 'history',
   'People & Institutions': 'history',
+  'Anthropology & Human Civilization': 'anthropology',
+  'Sociology & Social Development': 'anthropology',
+  'Magical Physics & Arcane Sciences': 'magic',
+  'Genetics, Biology & Evolution': 'science',
+  'Planetary & Astronomical Sciences': 'science',
+  'Environmental Sciences & Ecology': 'science',
+  'Archaeology & Historical Sciences': 'history',
+  'Intellectual History & Philosophy': 'history',
+  'Theology, Mythology & Folklore': 'anthropology',
+  'Mortuary Sciences & Funerary Culture': 'anthropology',
+  'International Relations & Geopolitics': 'government',
+  'Criminology, Forensics & Civil Protection': 'government',
+  'Psychology & Behavioral Sciences': 'healthcare',
+  'Literature, Publishing & Information': 'anthropology',
+  'Arts, Music & Performance': 'anthropology',
+  'Sport, Recreation & Leisure': 'anthropology',
+  'Domestic Life & Consumer Culture': 'anthropology',
+  'Fashion, Design & Material Sciences': 'anthropology',
+  'Advanced Architecture & Spatial Design': 'foundations',
+  'Quantitative Sciences & Civilizational Validation': 'science',
+  'Disaster Management & Humanitarian Affairs': 'government',
+  'Primary Sources & Historical Reconstruction': 'history',
+  'Individual Encyclopedic Registries': 'foundations',
+  'Archival Management & Continuity': 'history',
+  'Narrative Development': 'history',
   'Fashion & Material Culture': 'anthropology',
   'Cuisine & Culinary Culture': 'anthropology',
   'Theology & Religious Life': 'anthropology',
@@ -108,7 +133,7 @@ const entries = JSON.parse(get('data').textContent).map(({id, name}) => {
   const subject = ['Lore', 'Foundational reference', 'Culture', 'Healthcare department'].includes(originalSubject)
     ? ({government: 'Legal & political foundations', anthropology: 'Culture & society', science: 'Natural world', magic: 'Magic & inheritance', healthcare: 'Care & institutions'}[department] || 'General reference')
     : originalSubject;
-  const status = /^(?:historical-(?:research|medical-references)|civilization-research|living-world-research)/.test(id)
+  const status = /^(?:historical-(?:research|medical-references)|civilization-research|living-world-research|advanced-historical-research)/.test(id)
     ? 'Research'
     : /\bestablished AU canon\b/i.test(sourceStatus) ? 'Established AU canon'
       : /draft|proposed|working reference/i.test(sourceStatus + ' ' + intro) ? 'Working draft' : 'AU reference';
@@ -603,4 +628,33 @@ document.addEventListener('click', event => {
   }
 });
 window.addEventListener('hashchange', () => route());
+const scenario = get('advanced-calculator');
+if (scenario) {
+  const population = get('adv-pop');
+  const storageLoss = get('adv-loss');
+  const physicians = get('adv-phys');
+  const output = get('adv-output');
+  const fields = [population, storageLoss, physicians];
+  storageLoss.step = physicians.step = 'any';
+
+  function calculateScenario() {
+    if (fields.some(field => !field.value || !field.validity.valid)) {
+      output.textContent = 'Enter a population from 1 to 10,000,000, a storage loss from 0 to 90%, and 0 to 100,000 physician equivalents.';
+      return;
+    }
+    const residents = population.valueAsNumber;
+    const demand = residents * 4;
+    const capacity = physicians.valueAsNumber * 3600;
+    const grain = residents * 0.45 * 365 / 1000 / (1 - storageLoss.valueAsNumber / 100);
+    const format = value => value.toLocaleString(undefined, {maximumFractionDigits: 2});
+    output.textContent = [
+      `Annual grain procurement: ${format(grain)} tonnes.`,
+      `Outpatient demand: ${format(demand)} visits; available slots: ${format(capacity)}; unmet slots: ${format(Math.max(0, demand - capacity))}.`,
+      `Minimum outpatient equivalents (rounded up): ${format(Math.ceil(demand / 3600))}.`
+    ].join(' ');
+  }
+
+  scenario.addEventListener('input', calculateScenario);
+  calculateScenario();
+}
 route(false);

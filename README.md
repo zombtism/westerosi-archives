@@ -12,6 +12,8 @@ The Westerosi Archives is Flo’s worldbuilding reference for a *House of the Dr
 
 - **Living World** adds city and regional gazetteers, family dossiers, foodways, material culture, and the AU’s narrative and continuity registers.
 
+- **Advanced Studies** adds magical physics, natural and social sciences, reconstructed primary sources, encyclopedic registries, and narrative development. Its quantitative studies include an interactive district scenario calculator.
+
 Browse by department or search articles and sections with department, period, region, and subject filters. The Writer’s Toolkit collects examples for prices, travel, marriage law, naming, and etiquette with links to their source entries. Each article supports reading mode and appearance settings. Bookmarks, reading history, and appearance preferences stay in the current browser.
 
 ## Running and publishing

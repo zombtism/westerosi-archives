@@ -224,3 +224,16 @@ body.reading .related, body.reading footer { display: none; }
   .brand { gap: .25rem; }
   kbd { display: none; }
 }
+
+#advanced-calculator label {
+  display: grid;
+  gap: .35rem;
+  margin: .8rem 0;
+}
+#advanced-calculator input {
+  max-width: 14rem;
+  color: var(--ink);
+  background: var(--input);
+  border-color: var(--border);
+}
+#adv-output { color: var(--heading); margin-top: 1rem; }
