@@ -256,7 +256,7 @@ function addInlineReferences(entry) {
   for (const {node} of entry.sections) {
     const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT, {
       acceptNode(textNode) {
-        return textNode.parentElement.closest('a, button, h2, h3, h4, code, figcaption')
+        return textNode.parentElement.closest('a, button, h2, h3, h4, code, pre, figcaption')
           ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
       }
     });

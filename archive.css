@@ -237,3 +237,17 @@ body.reading .related, body.reading footer { display: none; }
   border-color: var(--border);
 }
 #adv-output { color: var(--heading); margin-top: 1rem; }
+
+.screen-manuscript {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: .9em;
+  line-height: var(--reading-spacing);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  border-radius: .4rem;
+  padding: clamp(.75rem, 3vw, 1.75rem);
+}
+.screen-note { color: var(--muted); font-size: .9em; font-style: italic; }
