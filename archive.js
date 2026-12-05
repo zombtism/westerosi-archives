@@ -62,7 +62,7 @@ const subjectDepartments = {
 
 const titleDepartments = {
   'Foundations': 'geography architecture education demography transportation',
-  'Government & Law': 'political constitutional law founding courts dynastic family-marriage military',
+  'Government & Law': 'political constitutional the-law regional-law founding courts dynastic family-marriage military',
   'Healthcare': 'medicine',
   'Economics': 'economics agriculture purchasing',
   'History': 'historical',
